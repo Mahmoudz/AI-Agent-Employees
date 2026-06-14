@@ -36,6 +36,7 @@ For navigation and search for the AI Agents website, reviews and demo APIs, plea
 |Workday Adaptive Planning|https://www.workday.com|AI software for workforce planning and financial forecasting.|HR,workforce planning|
 |Eightfold.ai|https://www.eightfold.ai|AI talent acquisition and retention tool using predictive analytics.|HR,talent acquisition|
 |ClickUp Brain|https://www.clickup.com|Integrates AI to assist in task management,note-taking, and team collaboration.|workplace,productivity,task management,note taking|
+|Sistava|https://sistava.com|Sistava is an AI agent orchestration platform for deploying and operating multiple AI agents that run your entire business across sales, marketing, finance, and customer support, reachable through Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks, with full computer use on your own OS.|sales,marketing,finance,customer support|
 
 
 ## Detailed List of AI Employees in Workplace 
